@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="container">
+
+<div class="menu-header">
+    <!-- Logo no canto superior direito -->
+    <img src="img/myLogo.png" alt="Logo" class="logo">
+</div>
+
+<header>
+<h1>REDFRAME STUDIO <span></span></h1>
+<h1>SPAWN DE <span>ARMAS</span></h1>
+<p>Escolha sua arma 🔥</p>
+</header>
+
+
+<input id="search" type="text" placeholder="Pesquisar arma...">
+
+<div class="tabs">
+    <button onclick="setCategory('all', this)" class="active">Todas</button>
+    <button onclick="setCategory('pistol', this)">Pistolas</button>
+    <button onclick="setCategory('smg', this)">SMGs</button>
+    <button onclick="setCategory('rifle', this)">Rifles</button>
+    <button onclick="setCategory('shotgun', this)">Shotguns</button>
+    <button onclick="setCategory('sniper', this)">Snipers</button>
+    <button onclick="setCategory('outras', this)">Outras</button>
+    
+</div>
+
+<div id="grid"></div>
+
+<p class="esc">ESC para fechar</p>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
